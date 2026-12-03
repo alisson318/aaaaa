@@ -52,7 +52,11 @@ const destinations = [
     image: "/imagens/foz-argentina.jpg",
     href: "https://aramastur.com/foz-e-argentina",
   },
-  { title: "Ilha do Mel", image: "/imagens/ilha-do-mel.jpg", href: "#" },
+  {
+    title: "Ilha do Mel",
+    image: "/imagens/ilha-do-mel.jpg",
+    href: "https://aramastur.com/ilha-do-mel",
+  },
   {
     title: "Balneário Camboriú",
     image: "/imagens/balneario-camboriu.jpg",
@@ -88,12 +92,12 @@ const destinations = [
   {
     title: "Aparecida do Norte e Campos do Jordão",
     image: "/imagens/aparecida-campos.jpg",
-    href: "#",
+    href: "https://aramastur.com/aparecida-e-campos-do-jordao/",
   },
   {
     title: "Compras no Brás",
     image: "/imagens/compras-bras.jpg",
-    href: "#",
+    href: "https://aramastur.com/bras",
   },
   {
     title: "Beto Carrero",
