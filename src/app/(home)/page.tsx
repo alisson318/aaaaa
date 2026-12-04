@@ -12,6 +12,7 @@ import {
 import Carousel from "@/components/photo-carousel";
 import Footer from "@/components/footer";
 import NavigationCard from "@/components/navigation-card";
+import { SantaHatAvatar } from "@/components/ui/santa-hat-avatar";
 import { getExternalLinkProps } from "@/lib/utils";
 
 const agency = {
@@ -142,17 +143,25 @@ const LinkButton = ({
 const AgencyProfile = () => {
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3 gap-4 items-stretch">
-      <div className="col-span-1 md:col-span-2 lg:col-span-1 xl:col-span-2 flex flex-col justify-between gap-6 p-6 lg:p-10 bg-muted rounded-xl font-light">
-        <div className="flex gap-4 items-center">
-          <div className="relative size-[60px] shrink-0 overflow-hidden rounded-full bg-background">
+      <div className="col-span-1 md:col-span-2 lg:col-span-1 xl:col-span-2 flex flex-col justify-between gap-6 p-6 lg:p-10 bg-muted rounded-xl font-light overflow-visible">
+        <div className="flex gap-4 items-center overflow-visible">
+          <SantaHatAvatar
+            hat="/imagens/santa-hat.webp"
+            size={60}
+            ring={false}
+            hatAt={[0.44, 0.17]}
+            hatRotate={-4}
+            className="shrink-0 overflow-visible bg-background rounded-full"
+          >
             <Image
               src="/imagens/logo-aramas.jpeg"
               alt="Logo Aramas Tur"
-              fill
+              width={60}
+              height={60}
               sizes="60px"
-              className="object-cover"
+              className="block size-full max-w-none rounded-full object-cover select-none"
             />
-          </div>
+          </SantaHatAvatar>
 
           <div className="flex flex-col gap-[2px]">
             <h1 className="text-lg">{agency.name}</h1>
